@@ -41,7 +41,7 @@
       "args": [
         "-y",
         "mcp-remote",
-        "https://bot.allata.com/api/dataproduct/tXysCPgAlMWKN1tNAGLV9eNKfFq4rxkWKxNj/mcp"
+        "https://bot.allata.com/api/dataproduct/<YOUR_TOKEN>/mcp"
       ]
     },
     "context-broker": {
